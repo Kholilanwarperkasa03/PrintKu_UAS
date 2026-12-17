@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_a_ringkasan" android:icon="@drawable/ic_layanan" android:title="Ringkasan"/>
+    <item android:id="@+id/nav_a_pesanan" android:icon="@drawable/ic_pesanan" android:title="Pesanan"/>
+    <item android:id="@+id/nav_a_layanan" android:icon="@drawable/ic_print" android:title="Layanan"/>
+    <item android:id="@+id/nav_a_pelanggan" android:icon="@drawable/ic_profil" android:title="Pelanggan"/>
+    <item android:id="@+id/nav_a_laporan" android:icon="@drawable/ic_laporan" android:title="Laporan"/>
+</menu>

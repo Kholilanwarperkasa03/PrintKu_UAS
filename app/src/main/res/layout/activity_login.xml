@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/latar"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvKembali"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/ic_kembali"
+            android:drawablePadding="14dp"
+            android:drawableTint="@color/hijau_tua"
+            android:gravity="center_vertical"
+            android:paddingVertical="8dp"
+            android:text="Masuk ke PrintKu"
+            android:textColor="@color/hijau_tua"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_kotak_ikon"
+            android:contentDescription="@null"
+            android:padding="17dp"
+            android:src="@drawable/ic_print" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Siap mencetak\nlebih praktis?"
+            android:textColor="@color/hijau_tua"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="28dp"
+            android:text="Masuk untuk memesan dan memantau progres dokumenmu."
+            android:textColor="#6B7F7C"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Email"
+            android:textColor="@color/hijau_tua"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_input"
+            android:hint="nama@email.com"
+            android:inputType="textEmailAddress"
+            android:paddingHorizontal="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kata sandi"
+            android:textColor="@color/hijau_tua"
+            android:textStyle="bold" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="6dp">
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_input"
+                android:hint="Kata sandi"
+                android:inputType="textPassword"
+                android:paddingStart="16dp"
+                android:paddingEnd="84dp" />
+
+            <TextView
+                android:id="@+id/tvLihat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="6dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="10dp"
+                android:text=""
+                android:textColor="@color/teal"
+                android:textStyle="bold"
+            android:drawableStart="@drawable/ic_mata"
+            android:drawablePadding="0dp"
+            android:drawableTint="#6B7F7C"
+            android:gravity="center_vertical"
+            android:contentDescription="Tampilkan kata sandi"
+            android:paddingEnd="12dp" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvLupa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="8dp"
+            android:text="Lupa kata sandi?"
+            android:textColor="@color/teal"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnMasuk"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_button"
+            android:text="Masuk"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDaftar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Belum punya akun? Daftar"
+            android:textColor="@color/teal"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvGuest"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Lanjut jelajah sebagai Guest"
+            android:textColor="@color/teal"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

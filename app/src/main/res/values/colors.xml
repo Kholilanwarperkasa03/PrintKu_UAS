@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="hijau_tua">#173B3A</color>
+    <color name="teal">#087F73</color>
+    <color name="teal_muda">#E0F1EE</color>
+    <color name="latar">#F4F6F5</color>
+    <color name="kuning_muda">#FFEFD0</color>
+    <color name="merah">#B54545</color>
+</resources>

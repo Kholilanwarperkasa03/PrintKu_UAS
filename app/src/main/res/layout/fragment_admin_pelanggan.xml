@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/latar"
+    android:orientation="vertical"
+    android:paddingStart="20dp"
+    android:paddingTop="20dp"
+    android:paddingEnd="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Pelanggan"
+            android:textColor="@color/hijau_tua"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Pelanggan PrintKu"
+        android:textColor="@color/hijau_tua"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvJumlahTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Memuat..."
+        android:textColor="#6B7F7C"
+        android:textSize="14sp" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/tvTambah"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_kotak_ikon"
+            android:clickable="true"
+            android:contentDescription="Tambah pelanggan"
+            android:focusable="true"
+            android:padding="14dp"
+            android:src="@drawable/ic_tambah" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etCari"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="14dp"
+        android:background="@drawable/bg_input"
+        android:hint="Cari nama, email, atau telepon"
+        android:inputType="text"
+        android:maxLines="1"
+        android:paddingHorizontal="16dp"
+            android:drawableStart="@drawable/ic_cari"
+            android:drawablePadding="12dp"
+            android:drawableTint="#6B7F7C"
+            android:gravity="center_vertical"
+            android:drawableEnd="@drawable/ic_filter" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Memuat..."
+        android:textColor="#6B7F7C"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPelanggan"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_info"
+        android:orientation="vertical"
+        android:padding="14dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kelola akses pelanggan"
+            android:textColor="@color/hijau_tua"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Lihat riwayat pesanan, perbarui kontak, atau nonaktifkan akun melalui detail pelanggan."
+            android:textColor="#6B7F7C"
+            android:textSize="13sp" />
+    </LinearLayout>
+</LinearLayout>
